@@ -1,0 +1,1474 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panduan Memilih Laptop Rp 13 Jutaan untuk Keluarga</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background-color: #f8fafc;
+      color: #1e293b;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    }
+
+    /* Animasi transisi halus */
+    .fade-in {
+      animation: fadeIn 0.28s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Scrollbar rapi untuk tabel di layar HP */
+    .table-scroll::-webkit-scrollbar {
+      height: 8px;
+    }
+    .table-scroll::-webkit-scrollbar-track {
+      background: #f1f5f9;
+      border-radius: 9999px;
+    }
+    .table-scroll::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    .table-scroll::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+
+    /* Aturan khusus cetak / Simpan PDF */
+    @media print {
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        font-size: 10.5pt;
+      }
+      section {
+        break-inside: avoid-page;
+        page-break-inside: avoid;
+      }
+      .print-break-inside-avoid {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      .shadow-sm, .shadow-md, .shadow-lg, .shadow-xl {
+        box-shadow: none !important;
+      }
+      .table-scroll {
+        overflow: visible !important;
+      }
+      table {
+        font-size: 8.5pt !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-indigo-100 selection:text-indigo-900">
+
+  <!-- =========================================================
+       NAVIGASI STICKY TOP BAR
+  ========================================================== -->
+  <nav class="no-print sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <!-- Brand -->
+      <a href="#ringkasan" class="flex items-center gap-2.5 group shrink-0">
+        <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 via-blue-600 to-slate-800 text-white flex items-center justify-center text-lg shadow-sm group-hover:scale-105 transition-transform">💻</span>
+        <div class="leading-tight">
+          <span class="font-display font-bold text-slate-900 text-sm sm:text-base block">Panduan Laptop 13 Jutaan</span>
+          <span class="text-[11px] text-slate-500 hidden sm:block">4 Windows vs 1 Apple (MacBook Neo)</span>
+        </div>
+      </a>
+
+      <!-- Menu Loncat Cepat Desktop -->
+      <div class="hidden lg:flex items-center gap-1 text-sm font-medium text-slate-600">
+        <a href="#kamus" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-indigo-700 transition">Kamus</a>
+        <a href="#pemilih" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-indigo-700 transition">Pilih Cepat</a>
+        <a href="#evaluasi" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-indigo-700 transition">Skor Aktivitas</a>
+        <a href="#skenario" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-indigo-700 transition">Skenario</a>
+        <a href="#profil" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-indigo-700 transition">5 Profil</a>
+        <a href="#spesifikasi" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-indigo-700 transition">Spesifikasi</a>
+        <a href="#checklist" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-indigo-700 transition">Checklist</a>
+      </div>
+
+      <!-- Tombol Cetak / Simpan PDF -->
+      <button
+        type="button"
+        onclick="window.print()"
+        class="inline-flex items-center gap-2 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl bg-gradient-to-r from-indigo-600 to-blue-600 hover:from-indigo-700 hover:to-blue-700 active:scale-95 text-white text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer shrink-0"
+        title="Cetak laporan atau simpan sebagai PDF"
+      >
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6v-8z"/>
+        </svg>
+        <span>Cetak / Simpan PDF</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- =========================================================
+       1. RINGKASAN 30 DETIK PAHAM & 3 PILIHAN UTAMA (HERO)
+  ========================================================== -->
+  <header id="ringkasan" class="relative overflow-hidden bg-gradient-to-br from-slate-900 via-indigo-950 to-blue-900 text-white pt-10 pb-16 sm:pt-14 sm:pb-20">
+    <!-- Dekorasi gradasi lembut -->
+    <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-indigo-500/20 blur-3xl"></div>
+    <div class="pointer-events-none absolute -bottom-24 -left-24 w-96 h-96 rounded-full bg-sky-400/15 blur-3xl"></div>
+
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Badge atas -->
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-indigo-100 text-xs sm:text-sm font-medium mb-5">
+        <span>⚡</span>
+        <span>Ringkasan 30 Detik Paham • Komparasi 5 Laptop Rp 13 Jutaan</span>
+      </div>
+
+      <!-- Judul & Subjudul -->
+      <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight max-w-4xl">
+        Panduan Memilih Laptop Rp 13 Jutaan untuk Keluarga
+      </h1>
+      <p class="mt-3 text-base sm:text-xl text-indigo-100/95 font-medium max-w-3xl leading-relaxed">
+        Komparasi Jujur 4 Laptop Windows vs 1 Opsi Apple (MacBook Neo) — Dirancang agar Mudah Dipahami Tanpa Istilah Rumit
+      </p>
+
+      <!-- Penjelasan Singkat 2 Kubu Besar -->
+      <div class="mt-6 p-4 sm:p-5 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 max-w-4xl">
+        <p class="text-sm sm:text-base text-indigo-50 leading-relaxed">
+          <strong class="text-white">Inti Perbandingan:</strong> Di budget sekitar <strong class="text-amber-300">Rp 13 juta</strong>, ada 2 kubu besar.
+          <strong>4 laptop Windows</strong> unggul telak di kapasitas <strong class="text-emerald-300">RAM 16 GB</strong> (2× lipat lebih lega) dan <strong class="text-emerald-300">port super lengkap</strong> tanpa perlu adaptor.
+          Sementara <strong class="text-purple-200">MacBook Neo dari Apple</strong> unggul di <strong class="text-purple-200">kenyamanan otomatis bersama iPhone/Apple Ecosystem</strong>, bodi super tipis, dan layar cerah 500 nits.
+        </p>
+      </div>
+
+      <!-- 3 KARTU REKOMENDASI UTAMA -->
+      <div class="mt-8 grid grid-cols-1 lg:grid-cols-3 gap-5">
+        <!-- Kartu 1: Acer Swift Go 14 AI -->
+        <div class="print-break-inside-avoid rounded-2xl bg-white text-slate-900 p-5 sm:p-6 shadow-xl border-2 border-emerald-400 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">
+                🏆 Paling Seimbang &amp; Aman
+              </span>
+              <span class="text-xs font-bold text-slate-500">Windows</span>
+            </div>
+            <h2 class="font-display text-lg sm:text-xl font-extrabold text-slate-900">
+              Acer Swift Go 14 AI <span class="text-slate-400 font-semibold text-sm block sm:inline">(SFG14-73)</span>
+            </h2>
+            <p class="mt-1 text-emerald-700 font-extrabold text-base">Rp 12,3 – 13,0 juta</p>
+            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+              <strong>RAM 16 GB</strong>, layar <strong>2,8K tajam</strong>, port lengkap (Thunderbolt 4, HDMI, microSD). Paling aman untuk Office, olah data tesis (Excel/SmartPLS/SPSS), dan edit foto/video ringan.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap gap-1.5 text-[11px] font-semibold text-slate-600">
+            <span class="px-2 py-1 rounded-md bg-emerald-50 text-emerald-800">Skor 4,9 / 5</span>
+            <span class="px-2 py-1 rounded-md bg-slate-100">x86 Aman Semua App</span>
+          </div>
+        </div>
+
+        <!-- Kartu 2: HP Pavilion Aero 13 -->
+        <div class="print-break-inside-avoid rounded-2xl bg-white text-slate-900 p-5 sm:p-6 shadow-xl border-2 border-sky-300 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-100 text-sky-800 text-xs font-bold">
+                🪶 Paling Ringan &amp; Anti-Silau
+              </span>
+              <span class="text-xs font-bold text-slate-500">Windows</span>
+            </div>
+            <h2 class="font-display text-lg sm:text-xl font-extrabold text-slate-900">
+              HP Pavilion Aero 13 <span class="text-slate-400 font-semibold text-sm block sm:inline">(13-bg0111AU)</span>
+            </h2>
+            <p class="mt-1 text-sky-700 font-extrabold text-base">Rp 12,8 – 13,3 juta</p>
+            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+              Bobot <strong>di bawah 1 kg</strong>, layar <strong>anti-glare 400 nits</strong> nyaman di kafe/ruang terang, performa x86 kencang, dan sudah bundling Office Home &amp; Student.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap gap-1.5 text-[11px] font-semibold text-slate-600">
+            <span class="px-2 py-1 rounded-md bg-sky-50 text-sky-800">Skor 4,6 / 5</span>
+            <span class="px-2 py-1 rounded-md bg-slate-100">Bobot &lt; 1 kg</span>
+          </div>
+        </div>
+
+        <!-- Kartu 3: MacBook Neo (Opsi Apple) -->
+        <div class="print-break-inside-avoid rounded-2xl bg-gradient-to-b from-slate-50 via-white to-purple-50/70 text-slate-900 p-5 sm:p-6 shadow-xl border-2 border-purple-300 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-purple-100 text-purple-800 text-xs font-bold">
+                🍎 Nyaman untuk Pengguna iPhone
+              </span>
+              <span class="text-xs font-bold text-purple-700">macOS</span>
+            </div>
+            <h2 class="font-display text-lg sm:text-xl font-extrabold text-slate-900">
+              MacBook Neo <span class="text-slate-400 font-semibold text-sm block sm:inline">(512 GB)</span>
+            </h2>
+            <p class="mt-1 text-purple-700 font-extrabold text-base">Rp 12,99 juta</p>
+            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
+              Super tipis (1,27 cm) &amp; ringan (1,23 kg), layar <strong>Liquid Retina 500 nits</strong>, speaker penuh, otomatis terhubung dengan iPhone (AirDrop, iCloud, salin-tempel instan).
+            </p>
+            <p class="mt-2 text-xs text-amber-800 bg-amber-50 border border-amber-200/80 rounded-lg p-2 leading-snug">
+              <strong>Catatan penting:</strong> RAM 8 GB (setengah dari Windows) &amp; hanya 2 port USB-C (butuh adaptor/dongle untuk proyektor HDMI &amp; USB biasa).
+            </p>
+          </div>
+          <div class="mt-3 pt-3 border-t border-purple-100 flex flex-wrap gap-1.5 text-[11px] font-semibold text-slate-600">
+            <span class="px-2 py-1 rounded-md bg-purple-100 text-purple-800">Skor 3,9 / 5</span>
+            <span class="px-2 py-1 rounded-md bg-slate-100">Juara Apple Ecosystem</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-14 sm:space-y-20">
+
+    <!-- =========================================================
+         2. KAMUS SINGKAT KELUARGA (5 KARTU ANALOGI SEHARI-HARI)
+    ========================================================== -->
+    <section id="kamus" class="scroll-mt-24">
+      <div class="mb-6">
+        <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Biar Semua Anggota Keluarga Paham</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+          📖 Kamus Singkat Keluarga
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-1">
+          5 istilah penting dijelaskan dengan analogi sehari-hari tanpa bahasa teknis yang membingungkan.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+        <!-- Kartu 1 -->
+        <div class="print-break-inside-avoid bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm hover:shadow-md transition">
+          <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-2xl mb-3">🗄️</div>
+          <h3 class="font-display font-bold text-slate-900 text-base">RAM 8 GB vs 16 GB</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Ibarat <strong>ukuran meja kerja</strong>. MacBook Neo (8 GB) rapi dan efisien, tapi <strong>16 GB</strong> di keempat laptop Windows memberi meja <strong>2× lebih luas</strong> saat buka puluhan tab browser + Excel besar + aplikasi statistik bersamaan.
+          </p>
+        </div>
+
+        <!-- Kartu 2 -->
+        <div class="print-break-inside-avoid bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm hover:shadow-md transition">
+          <div class="w-11 h-11 rounded-xl bg-purple-100 text-purple-700 flex items-center justify-center text-2xl mb-3">📱</div>
+          <h3 class="font-display font-bold text-slate-900 text-base">Ekosistem Apple vs Jembatan Windows</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            <strong>MacBook Neo</strong> langsung nyambung otomatis dengan iPhone (AirDrop, iCloud). Laptop <strong>Windows</strong> tetap bisa nyambung iPhone memakai aplikasi gratis: <em>iCloud for Windows</em>, <em>Microsoft Phone Link</em>, dan <em>LocalSend</em>.
+          </p>
+        </div>
+
+        <!-- Kartu 3 -->
+        <div class="print-break-inside-avoid bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm hover:shadow-md transition">
+          <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-2xl mb-3">⚙️</div>
+          <h3 class="font-display font-bold text-slate-900 text-base">Arsitektur x86 vs ARM</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Aplikasi statistik kampus (SPSS, SmartPLS, makro Excel) berjalan <strong>100% lancar di Windows x86</strong> (Acer, HP, Lenovo). Windows ARM (ASUS) berisiko kendala kompatibilitas; MacBook Neo (A18 Pro) lancar di aplikasi Mac tapi tetap perlu cek dukungan software kampus tertentu.
+          </p>
+        </div>
+
+        <!-- Kartu 4 -->
+        <div class="print-break-inside-avoid bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm hover:shadow-md transition">
+          <div class="w-11 h-11 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center text-2xl mb-3">🔌</div>
+          <h3 class="font-display font-bold text-slate-900 text-base">Port Lengkap vs Dongle/Adaptor</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Keempat laptop Windows punya colokan <strong>HDMI &amp; USB biasa bawaan</strong> (langsung colok proyektor kampus/kantor). <strong>MacBook Neo</strong> hanya punya 2 port USB-C sehingga perlu membawa adaptor tambahan.
+          </p>
+        </div>
+
+        <!-- Kartu 5 -->
+        <div class="print-break-inside-avoid bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm hover:shadow-md transition sm:col-span-2 lg:col-span-2">
+          <div class="w-11 h-11 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center text-2xl mb-3">🖥️</div>
+          <h3 class="font-display font-bold text-slate-900 text-base">Layar Anti-Glare vs Glossy / Retina</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            <strong>Anti-glare</strong> (HP) bebas pantulan lampu kafe; <strong>OLED Glossy</strong> (ASUS, Lenovo) warna sangat kontras tapi memantul di ruang terang; <strong>Liquid Retina 500 nits</strong> (MacBook Neo) sangat cerah; <strong>2,8K IPS</strong> (Acer) membuat teks &amp; tabel super tajam.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. PEMILIH CEPAT INTERAKTIF ("PRIORITAS UTAMA ANDA APA?")
+    ========================================================== -->
+    <section id="pemilih" class="scroll-mt-24">
+      <div class="bg-gradient-to-br from-indigo-50/90 via-white to-purple-50/70 rounded-3xl p-6 sm:p-8 border border-indigo-100 shadow-sm">
+        <div class="mb-6">
+          <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Bantuan Keputusan Instan</span>
+          <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+            🎯 Prioritas Utama Anda Apa?
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-1">
+            Pilih satu pernyataan yang paling menggambarkan kebiasaan Anda sehari-hari.
+          </p>
+        </div>
+
+        <!-- 5 Tombol Pilihan -->
+        <div id="priority-buttons" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          <!-- Diisi oleh JavaScript -->
+        </div>
+
+        <!-- Kartu Rekomendasi Dinamis -->
+        <div id="priority-result" class="mt-6 rounded-2xl bg-white border-2 border-indigo-200 p-5 sm:p-6 shadow-md fade-in">
+          <!-- Diisi oleh JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. EVALUASI 5 AKTIVITAS UTAMA (GRAFIK BATANG INTERAKTIF)
+    ========================================================== -->
+    <section id="evaluasi" class="scroll-mt-24">
+      <div class="mb-6">
+        <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Penilaian Jujur 5 Laptop</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+          📊 Evaluasi 5 Aktivitas Utama
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-1">
+          Skala <strong>5/5</strong> (Sangat Unggul) hingga <strong>1/5</strong> (Kurang Direkomendasikan). Klik tab aktivitas di bawah untuk membandingkan detailnya.
+        </p>
+      </div>
+
+      <!-- Filter Tab Aktivitas -->
+      <div id="activity-filters" class="no-print flex flex-wrap gap-2 mb-6" role="tablist">
+        <!-- Diisi oleh JavaScript -->
+      </div>
+
+      <!-- Konten Grafik Batang Horizontal -->
+      <div id="activity-content" class="space-y-5">
+        <!-- Diisi oleh JavaScript -->
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. PERBANDINGAN SKENARIO SEHARI-HARI (5 TAB INTERAKTIF)
+    ========================================================== -->
+    <section id="skenario" class="scroll-mt-24">
+      <div class="mb-6">
+        <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Pemakaian Nyata Sehari-hari</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+          🌟 Perbandingan Skenario Sehari-hari
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-1">
+          Lihat bagaimana ke-5 laptop ini bekerja di situasi nyata — termasuk kenyamanan khusus untuk pengguna iPhone.
+        </p>
+      </div>
+
+      <!-- Tab Buttons -->
+      <div id="scenario-tabs" class="no-print flex flex-wrap gap-2 mb-5" role="tablist">
+        <!-- Diisi oleh JavaScript -->
+      </div>
+
+      <!-- Konten Tab Skenario -->
+      <div id="scenario-content" class="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200 shadow-sm fade-in">
+        <!-- Diisi oleh JavaScript -->
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. PROFIL LENGKAP 5 LAPTOP
+    ========================================================== -->
+    <section id="profil" class="scroll-mt-24">
+      <div class="mb-6">
+        <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Kelebihan, Kekurangan &amp; Profil Ideal</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+          💻 Profil Lengkap 5 Laptop
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-1">
+          Ringkasan plus-minus yang jujur untuk 4 laptop Windows dan 1 opsi Apple (MacBook Neo).
+        </p>
+      </div>
+
+      <div id="profile-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Diisi oleh JavaScript -->
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. TABEL SPESIFIKASI LENGKAP DENGAN TOGGLE MODE
+    ========================================================== -->
+    <section id="spesifikasi" class="scroll-mt-24">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Data Teknis Lengkap 5 Model</span>
+          <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+            📋 Tabel Perbandingan Spesifikasi
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-1">
+            Geser tabel ke kanan jika membuka dari HP. Kolom nama parameter akan tetap menempel di kiri.
+          </p>
+        </div>
+
+        <!-- Toggle Mode Ringkas Keluarga vs Mode Teknis Lengkap -->
+        <div class="no-print inline-flex p-1 rounded-xl bg-slate-200/80 border border-slate-300/60 self-start sm:self-auto shrink-0">
+          <button
+            type="button"
+            id="btn-mode-ringkas"
+            onclick="setSpecMode('ringkas')"
+            class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition cursor-pointer"
+          >
+            Mode Ringkas Keluarga
+          </button>
+          <button
+            type="button"
+            id="btn-mode-lengkap"
+            onclick="setSpecMode('lengkap')"
+            class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition cursor-pointer"
+          >
+            Mode Teknis Lengkap
+          </button>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <div class="table-scroll overflow-x-auto">
+          <table class="w-full text-left border-collapse min-w-[820px]">
+            <thead>
+              <tr class="bg-slate-900 text-white text-xs sm:text-sm">
+                <th class="sticky left-0 z-20 bg-slate-900 px-4 py-4 font-display font-bold w-40 border-r border-slate-700">
+                  Parameter
+                </th>
+                <th class="px-4 py-4 font-display font-bold bg-purple-950 border-r border-purple-800">
+                  <span class="block text-[11px] uppercase tracking-wider text-purple-300 font-semibold">🍎 Opsi Apple</span>
+                  MacBook Neo
+                </th>
+                <th class="px-4 py-4 font-display font-bold bg-emerald-950 border-r border-emerald-800">
+                  <span class="block text-[11px] uppercase tracking-wider text-emerald-300 font-semibold">🏆 Terbaik</span>
+                  Acer Swift Go 14 AI
+                </th>
+                <th class="px-4 py-4 font-display font-bold bg-sky-950 border-r border-sky-800">
+                  <span class="block text-[11px] uppercase tracking-wider text-sky-300 font-semibold">🪶 Teringan</span>
+                  HP Pavilion Aero 13
+                </th>
+                <th class="px-4 py-4 font-display font-bold border-r border-slate-700">
+                  <span class="block text-[11px] uppercase tracking-wider text-amber-300 font-semibold">🔋 Baterai Awet</span>
+                  ASUS Vivobook S14 OLED
+                </th>
+                <th class="px-4 py-4 font-display font-bold">
+                  <span class="block text-[11px] uppercase tracking-wider text-indigo-300 font-semibold">⌨️ CPU &amp; Ketik</span>
+                  Lenovo IdeaPad Slim 5 OLED
+                </th>
+              </tr>
+            </thead>
+            <tbody id="spec-table-body" class="divide-y divide-slate-200 text-xs sm:text-sm">
+              <!-- Diisi oleh JavaScript -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. PANDUAN KEPUTUSAN CEPAT & CHECKLIST INTERAKTIF
+    ========================================================== -->
+    <section id="checklist" class="scroll-mt-24 space-y-8">
+      <!-- 3 Jalur Keputusan Cepat -->
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Kesimpulan Akhir</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+          🧭 3 Jalur Keputusan Cepat
+        </h2>
+        <div class="mt-5 grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="print-break-inside-avoid bg-emerald-50/80 border border-emerald-200 rounded-2xl p-5">
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Jalur 1 • Serba Bisa</span>
+            <h3 class="font-display font-extrabold text-slate-900 text-lg mt-1">Pilih Acer Swift Go 14 AI</h3>
+            <p class="mt-2 text-sm text-slate-700 leading-relaxed">
+              Jika ingin 1 laptop Windows paling aman untuk olah data tesis, kerja kantor, edit foto/video, layar 2,8K setajam Retina, dan port super lengkap.
+            </p>
+          </div>
+          <div class="print-break-inside-avoid bg-sky-50/80 border border-sky-200 rounded-2xl p-5">
+            <span class="text-xs font-bold uppercase tracking-wider text-sky-700">Jalur 2 • Super Ringan</span>
+            <h3 class="font-display font-extrabold text-slate-900 text-lg mt-1">Pilih HP Pavilion Aero 13</h3>
+            <p class="mt-2 text-sm text-slate-700 leading-relaxed">
+              Jika beban tas paling enteng (&lt; 1 kg) dan layar anti-silau adalah prioritas nomor satu, serta tidak keberatan membawa charger GaN kecil.
+            </p>
+          </div>
+          <div class="print-break-inside-avoid bg-purple-50/80 border border-purple-200 rounded-2xl p-5">
+            <span class="text-xs font-bold uppercase tracking-wider text-purple-700">Jalur 3 • Apple Ecosystem</span>
+            <h3 class="font-display font-extrabold text-slate-900 text-lg mt-1">Pilih MacBook Neo</h3>
+            <p class="mt-2 text-sm text-slate-700 leading-relaxed">
+              Jika kenyamanan otomatis bersama iPhone (AirDrop, iCloud) dan bodi super tipis paling diutamakan, serta siap dengan RAM 8 GB &amp; adaptor USB-C.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Checklist Interaktif Sebelum Membeli -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border-2 border-emerald-200 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Wajib Dicek Sebelum Transaksi</span>
+            <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+              ✅ Checklist Sebelum Membeli
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base mt-1">
+              Centang poin yang sesuai dengan laptop incaran Anda agar tidak salah beli.
+            </p>
+          </div>
+          <div id="checklist-badge" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-100 text-slate-700 font-bold text-sm self-start sm:self-auto shrink-0 transition-colors">
+            0/6 dicek
+          </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden mb-6">
+          <div id="checklist-bar" class="h-full bg-emerald-500 rounded-full transition-all duration-300" style="width: 0%"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <!-- Kelompok 1: Checklist Umum & Laptop Windows -->
+          <div class="space-y-3">
+            <h3 class="font-display font-bold text-slate-900 text-sm sm:text-base uppercase tracking-wide flex items-center gap-2 pb-2 border-b border-slate-100">
+              <span>💻</span> Checklist Umum &amp; Laptop Windows
+            </h3>
+
+            <label class="flex items-start gap-3 p-3.5 rounded-2xl border border-slate-200 hover:border-emerald-300 hover:bg-emerald-50/40 transition cursor-pointer">
+              <input type="checkbox" class="checklist-box mt-1 w-5 h-5 rounded text-emerald-600 focus:ring-emerald-500 cursor-pointer shrink-0" data-key="win_sku" />
+              <div>
+                <span class="font-display font-bold text-slate-900 text-sm block">1. Verifikasi SKU layar Acer Swift Go 14 AI</span>
+                <span class="text-xs sm:text-sm text-slate-600 mt-0.5 block leading-relaxed">
+                  Pastikan deskripsi mencantumkan panel <strong>2,8K IPS / OLED 100% sRGB/DCI-P3</strong>, bukan varian WUXGA biasa.
+                </span>
+              </div>
+            </label>
+
+            <label class="flex items-start gap-3 p-3.5 rounded-2xl border border-slate-200 hover:border-emerald-300 hover:bg-emerald-50/40 transition cursor-pointer">
+              <input type="checkbox" class="checklist-box mt-1 w-5 h-5 rounded text-emerald-600 focus:ring-emerald-500 cursor-pointer shrink-0" data-key="win_office" />
+              <div>
+                <span class="font-display font-bold text-slate-900 text-sm block">2. Cek bundling Microsoft Office permanen</span>
+                <span class="text-xs sm:text-sm text-slate-600 mt-0.5 block leading-relaxed">
+                  Pastikan sudah termasuk <strong>Office Home &amp; Student / Office Home 2024 permanen</strong> di spesifikasi toko agar hemat biaya langganan.
+                </span>
+              </div>
+            </label>
+
+            <label class="flex items-start gap-3 p-3.5 rounded-2xl border border-slate-200 hover:border-emerald-300 hover:bg-emerald-50/40 transition cursor-pointer">
+              <input type="checkbox" class="checklist-box mt-1 w-5 h-5 rounded text-emerald-600 focus:ring-emerald-500 cursor-pointer shrink-0" data-key="win_garansi" />
+              <div>
+                <span class="font-display font-bold text-slate-900 text-sm block">3. Garansi resmi Indonesia &amp; ADP</span>
+                <span class="text-xs sm:text-sm text-slate-600 mt-0.5 block leading-relaxed">
+                  Pastikan <strong>garansi resmi min. 2 tahun</strong> dan tanyakan apakah sudah mencakup <strong>Accidental Damage Protection (ADP)</strong>.
+                </span>
+              </div>
+            </label>
+          </div>
+
+          <!-- Kelompok 2: Checklist Khusus MacBook Neo -->
+          <div class="space-y-3">
+            <h3 class="font-display font-bold text-purple-900 text-sm sm:text-base uppercase tracking-wide flex items-center gap-2 pb-2 border-b border-purple-100">
+              <span>🍎</span> Checklist Khusus Jika Memilih MacBook Neo
+            </h3>
+
+            <label class="flex items-start gap-3 p-3.5 rounded-2xl border border-purple-200/80 hover:border-purple-400 hover:bg-purple-50/40 transition cursor-pointer">
+              <input type="checkbox" class="checklist-box mt-1 w-5 h-5 rounded text-purple-600 focus:ring-purple-500 cursor-pointer shrink-0" data-key="mac_sku" />
+              <div>
+                <span class="font-display font-bold text-slate-900 text-sm block">4. Pastikan varian 512 GB &amp; cek fitur Touch ID</span>
+                <span class="text-xs sm:text-sm text-slate-600 mt-0.5 block leading-relaxed">
+                  Pilih varian storage <strong>512 GB (~Rp 12,99 jt)</strong> dan pastikan apakah varian tersebut sudah menyertakan <strong>Touch ID</strong>.
+                </span>
+              </div>
+            </label>
+
+            <label class="flex items-start gap-3 p-3.5 rounded-2xl border border-purple-200/80 hover:border-purple-400 hover:bg-purple-50/40 transition cursor-pointer">
+              <input type="checkbox" class="checklist-box mt-1 w-5 h-5 rounded text-purple-600 focus:ring-purple-500 cursor-pointer shrink-0" data-key="mac_dongle" />
+              <div>
+                <span class="font-display font-bold text-slate-900 text-sm block">5. Siapkan anggaran USB-C Hub / Adaptor</span>
+                <span class="text-xs sm:text-sm text-slate-600 mt-0.5 block leading-relaxed">
+                  Sediakan adaptor <strong>USB-C ke HDMI + USB-A</strong> agar tetap bisa colok proyektor kampus/kantor dan flashdisk biasa.
+                </span>
+              </div>
+            </label>
+
+            <label class="flex items-start gap-3 p-3.5 rounded-2xl border border-purple-200/80 hover:border-purple-400 hover:bg-purple-50/40 transition cursor-pointer">
+              <input type="checkbox" class="checklist-box mt-1 w-5 h-5 rounded text-purple-600 focus:ring-purple-500 cursor-pointer shrink-0" data-key="mac_app" />
+              <div>
+                <span class="font-display font-bold text-slate-900 text-sm block">6. Cek lisensi Office Mac &amp; kecukupan RAM 8 GB</span>
+                <span class="text-xs sm:text-sm text-slate-600 mt-0.5 block leading-relaxed">
+                  Cek biaya <strong>Microsoft Office untuk Mac</strong> dan pastikan aplikasi olah data tesis/kerja Anda berjalan lancar di <strong>RAM 8 GB</strong>.
+                </span>
+              </div>
+            </label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-400 py-8 mt-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm">
+      <p>Disusun dari <strong>Laporan Komparasi 5 Laptop Rp 13 Jutaan (4 Windows + MacBook Neo)</strong>.</p>
+      <p class="no-print">Tips: Klik <strong>Cetak / Simpan PDF</strong> di pojok kanan atas untuk dibagikan ke grup keluarga.</p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       JAVASCRIPT: DATA & INTERAKTIVITAS LENGKAP
+  ========================================================== -->
+  <script>
+    // ---------------------------------------------------------
+    // 1. PEMILIH CEPAT INTERAKTIF (5 PRIORITAS)
+    // ---------------------------------------------------------
+    const priorities = [
+      {
+        id: 'apple',
+        icon: '🍎',
+        label: 'Pakai iPhone / Apple Ecosystem & ingin semua serba otomatis nyambung',
+        laptop: 'MacBook Neo (512 GB)',
+        price: 'Rp 12,99 juta',
+        badge: 'Opsi Apple Ecosystem',
+        badgeClass: 'bg-purple-100 text-purple-800',
+        reason: 'Integrasi bawaan macOS dengan iPhone paling mulus (AirDrop instan, iCloud otomatis, salin-tempel lintas perangkat). Bodi paling tipis (1,27 cm), layar Liquid Retina 500 nits cerah, speaker penuh, dan charger 20W mungil.',
+        honestNote: 'Catatan jujur: RAM hanya 8 GB (setengah dari opsi Windows) dan hanya punya 2 port USB-C sehingga perlu membeli adaptor HDMI/USB-A terpisah.',
+        profileId: 'card-mac'
+      },
+      {
+        id: 'seimbang',
+        icon: '🏆',
+        label: 'Cari 1 laptop paling seimbang untuk tesis, kantor & edit foto/video',
+        laptop: 'Acer Swift Go 14 AI (SFG14-73)',
+        price: 'Rp 12,3 – 13,0 juta',
+        badge: 'Terbaik Keseluruhan (Windows)',
+        badgeClass: 'bg-emerald-100 text-emerald-800',
+        reason: 'RAM 16 GB + prosesor x86 (Core Ultra 5) aman 100% untuk Excel besar, SmartPLS, SPSS, dan multitasking berat. Layar 2,8K super tajam, GPU Intel Arc terbaik untuk edit visual, dan port terlengkap (2× Thunderbolt 4, HDMI, microSD).',
+        honestNote: 'Catatan jujur: Kipas terdengar saat beban berat dan speaker arah bawah kalah penuh dibanding MacBook.',
+        profileId: 'card-acer'
+      },
+      {
+        id: 'ringan',
+        icon: '🪶',
+        label: 'Paling penting enteng (< 1 kg) & tidak silau dibawa ke mana-mana',
+        laptop: 'HP Pavilion Aero 13 (13-bg0111AU)',
+        price: 'Rp 12,8 – 13,3 juta',
+        badge: 'Paling Ringan (Windows)',
+        badgeClass: 'bg-sky-100 text-sky-800',
+        reason: 'Bobot di bawah 1 kg paling ramah punggung untuk mobilitas kantor-kampus. Layar IPS anti-glare 400 nits nyaman di kafe/ruang terang, performa Ryzen 5 (x86) + RAM 16 GB kencang, dan sudah bundling Office Home & Student.',
+        honestNote: 'Catatan jujur: Kapasitas baterai paling kecil di antara rival Windows (43 Wh, ~6–8 jam nyata) dan belum punya port Thunderbolt.',
+        profileId: 'card-hp'
+      },
+      {
+        id: 'baterai',
+        icon: '🔋',
+        label: 'Sering kerja di luar / perjalanan jauh tanpa cari colokan listrik',
+        laptop: 'ASUS Vivobook S14 OLED (S3407QA)',
+        price: 'Rp 13,2 – 13,4 juta',
+        badge: 'Baterai Paling Awet (Windows)',
+        badgeClass: 'bg-amber-100 text-amber-800',
+        reason: 'Baterai jumbo 70 Wh + efisiensi prosesor Snapdragon ARM (klaim s/d 30,5 jam) memungkinkan keluar rumah seharian tanpa charger. Bodi dingin, senyap, layar OLED kontras tinggi, dan tahan banting MIL-STD-810H.',
+        honestNote: 'Catatan jujur: Berisiko kendala kompatibilitas pada software statistik/plugin x86 tertentu di Windows ARM, dan layar glossy memantul di ruang terang.',
+        profileId: 'card-asus'
+      },
+      {
+        id: 'meja',
+        icon: '⌨️',
+        label: 'Sering kerja di meja, mengetik panjang & multitasking CPU berat',
+        laptop: 'Lenovo IdeaPad Slim 5 OLED (14IRL8)',
+        price: 'Rp 13,2 – 13,7 juta',
+        badge: 'CPU & Keyboard Terbaik (Windows)',
+        badgeClass: 'bg-indigo-100 text-indigo-800',
+        reason: 'Tenaga prosesor Core i7 seri H (10-core/16-thread) paling kencang untuk komputasi data berat dan buka banyak aplikasi sekaligus. Keyboard Lenovo paling empuk untuk mengetik bab tesis berjam-jam, dengan speaker hadap atas.',
+        honestNote: 'Catatan jujur: Bobot paling berat (1,46 kg) & bodi paling tebal, serta GPU Intel UHD paling lambat untuk render video.',
+        profileId: 'card-lenovo'
+      }
+    ];
+
+    let activePriorityId = 'apple';
+
+    function renderPrioritySelector() {
+      const btnContainer = document.getElementById('priority-buttons');
+      const resContainer = document.getElementById('priority-result');
+
+      btnContainer.innerHTML = priorities.map(p => {
+        const isActive = p.id === activePriorityId;
+        return `
+          <button
+            type="button"
+            onclick="selectPriority('${p.id}')"
+            class="text-left p-4 rounded-2xl border-2 transition cursor-pointer flex items-start gap-3 ${
+              isActive
+                ? 'bg-indigo-600 text-white border-indigo-600 shadow-md'
+                : 'bg-white text-slate-800 border-slate-200 hover:border-indigo-300 hover:bg-indigo-50/40'
+            }"
+          >
+            <span class="text-2xl shrink-0 leading-none mt-0.5">${p.icon}</span>
+            <span class="text-xs sm:text-sm font-semibold leading-snug">${p.label}</span>
+          </button>
+        `;
+      }).join('');
+
+      const selected = priorities.find(p => p.id === activePriorityId);
+      resContainer.innerHTML = `
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+          <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold self-start ${selected.badgeClass}">${selected.badge}</span>
+          <span class="text-indigo-700 font-extrabold text-base sm:text-lg">${selected.price}</span>
+        </div>
+        <h3 class="font-display text-xl sm:text-2xl font-extrabold text-slate-900">
+          Rekomendasi: ${selected.laptop}
+        </h3>
+        <p class="mt-2 text-sm sm:text-base text-slate-700 leading-relaxed">
+          ${selected.reason}
+        </p>
+        <div class="mt-3 p-3 rounded-xl bg-amber-50/90 border border-amber-200/80 text-xs sm:text-sm text-amber-900">
+          ⚠️ ${selected.honestNote}
+        </div>
+        <div class="mt-4">
+          <a href="#${selected.profileId}" class="no-print inline-flex items-center gap-1.5 text-sm font-bold text-indigo-600 hover:text-indigo-800 transition">
+            Lihat profil lengkap kelebihan &amp; kekurangannya →
+          </a>
+        </div>
+      `;
+    }
+
+    function selectPriority(id) {
+      activePriorityId = id;
+      renderPrioritySelector();
+    }
+
+    // ---------------------------------------------------------
+    // 2. EVALUASI 5 AKTIVITAS UTAMA (5 LAPTOP)
+    // ---------------------------------------------------------
+    const activityTabs = [
+      { id: 'rata', label: 'Semua / Skor Rata-rata' },
+      { id: 'office', label: 'Office & Menulis' },
+      { id: 'tesis', label: 'Olah Data Tesis' },
+      { id: 'editing', label: 'Edit Foto & Video' },
+      { id: 'multitasking', label: 'Multitasking Berat' },
+      { id: 'mobilitas', label: 'Mobilitas Harian' }
+    ];
+
+    const laptopEvalData = [
+      {
+        name: 'Acer Swift Go 14 AI',
+        tag: '🏆 Windows',
+        tagClass: 'bg-emerald-100 text-emerald-800',
+        scores: {
+          office: { val: 5.0, note: 'Layar 2,8K membuat teks sangat tajam dan nyaman dibaca lama.' },
+          tesis: { val: 5.0, note: 'Arsitektur x86 + RAM 16 GB mulus tanpa kendala emulasi.' },
+          editing: { val: 5.0, note: 'GPU Intel Arc + layar 2,8K 100% sRGB terbaik untuk edit visual.' },
+          multitasking: { val: 5.0, note: 'RAM 16 GB LPDDR5X + Core Ultra 5 menjaga perpindahan jendela tetap mulus.' },
+          mobilitas: { val: 4.5, note: 'Bobot ~1,3 kg masih enteng, baterai 65 Wh tahan seharian kerja.' }
+        }
+      },
+      {
+        name: 'HP Pavilion Aero 13',
+        tag: '🪶 Windows',
+        tagClass: 'bg-sky-100 text-sky-800',
+        scores: {
+          office: { val: 4.5, note: 'Layar anti-glare nyaman di mata; sudah bundling Office Home & Student.' },
+          tesis: { val: 5.0, note: 'Ryzen 5 (x86) + RAM 16 GB stabil untuk software statistik & Excel besar.' },
+          editing: { val: 4.0, note: 'AMD Radeon + 100% sRGB lancar untuk edit foto & video 1080p ringan.' },
+          multitasking: { val: 4.5, note: 'RAM 16 GB kencang, meski layar 13,3" agak sempit untuk split-screen.' },
+          mobilitas: { val: 5.0, note: 'Bobot di bawah 1 kg, paling ramah punggung untuk mobilitas tinggi.' }
+        }
+      },
+      {
+        name: 'Lenovo IdeaPad Slim 5 OLED',
+        tag: '⌨️ Windows',
+        tagClass: 'bg-indigo-100 text-indigo-800',
+        scores: {
+          office: { val: 4.5, note: 'Keyboard Lenovo paling nyaman untuk mengetik bab tesis berjam-jam.' },
+          tesis: { val: 5.0, note: 'CPU seri H (10-core/16-thread) paling kencang untuk komputasi data berat.' },
+          editing: { val: 3.0, note: 'Warna OLED 100% DCI-P3 akurat, tapi Intel UHD paling lambat render video.' },
+          multitasking: { val: 5.0, note: 'Tenaga multi-core seri H sangat leluasa membuka banyak aplikasi berat.' },
+          mobilitas: { val: 3.0, note: 'Bobot 1,46 kg & bodi paling tebal terasa paling berat di dalam tas.' }
+        }
+      },
+      {
+        name: 'MacBook Neo (Opsi Apple)',
+        tag: '🍎 macOS',
+        tagClass: 'bg-purple-100 text-purple-800',
+        scores: {
+          office: { val: 4.5, note: 'Layar Liquid Retina 500 nits tajam & cerah; catatan: Office biasanya dibeli/langganan terpisah.' },
+          tesis: { val: 3.5, note: 'Chip Apple A18 Pro responsif, tapi RAM 8 GB cepat penuh untuk Excel besar & beberapa add-in statistik lebih optimal di Windows.' },
+          editing: { val: 4.0, note: 'Apple Media Engine + layar cerah bagus untuk edit ringan, dibatasi RAM 8 GB untuk proyek berat.' },
+          multitasking: { val: 3.0, note: 'RAM 8 GB setengah dari Windows, kurang lega saat buka puluhan tab + aplikasi data sekaligus.' },
+          mobilitas: { val: 4.5, note: 'Tipis 1,27 cm, ringan 1,23 kg, baterai s/d 11 jam web & charger 20W mungil; catatan: perlu bawa adaptor/dongle.' }
+        }
+      },
+      {
+        name: 'ASUS Vivobook S14 OLED',
+        tag: '🔋 Windows ARM',
+        tagClass: 'bg-amber-100 text-amber-800',
+        scores: {
+          office: { val: 4.5, note: 'Office berjalan native di ARM; key travel 1,7 mm empuk.' },
+          tesis: { val: 2.5, note: 'Berisiko butuh emulasi / kendala kompatibilitas software statistik di Windows ARM.' },
+          editing: { val: 3.5, note: 'Warna OLED bagus, tapi plugin editing x86 tertentu belum optimal di ARM.' },
+          multitasking: { val: 4.5, note: 'Sangat responsif untuk aplikasi native dan browsing intensif.' },
+          mobilitas: { val: 4.5, note: 'Baterai jumbo 70 Wh memungkinkan keluar rumah tanpa membawa charger.' }
+        }
+      }
+    ];
+
+    let activeActivityTab = 'rata';
+
+    function getScoreStyle(val) {
+      if (val >= 4.5) return { bar: 'bg-emerald-500', badge: 'bg-emerald-100 text-emerald-800' };
+      if (val >= 4.0) return { bar: 'bg-sky-500', badge: 'bg-sky-100 text-sky-800' };
+      if (val >= 3.5) return { bar: 'bg-indigo-500', badge: 'bg-indigo-100 text-indigo-800' };
+      if (val >= 3.0) return { bar: 'bg-amber-500', badge: 'bg-amber-100 text-amber-800' };
+      return { bar: 'bg-rose-500', badge: 'bg-rose-100 text-rose-800' };
+    }
+
+    function renderActivityFilters() {
+      const container = document.getElementById('activity-filters');
+      container.innerHTML = activityTabs.map(t => {
+        const active = t.id === activeActivityTab;
+        return `
+          <button
+            type="button"
+            onclick="setActivityTab('${t.id}')"
+            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer ${
+              active
+                ? 'bg-indigo-600 text-white shadow-sm'
+                : 'bg-white text-slate-600 border border-slate-200 hover:bg-slate-100'
+            }"
+          >
+            ${t.label}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderActivityContent() {
+      const container = document.getElementById('activity-content');
+
+      if (activeActivityTab === 'rata') {
+        const summaryList = laptopEvalData.map(lap => {
+          const vals = Object.values(lap.scores).map(s => s.val);
+          const total = vals.reduce((a, b) => a + b, 0);
+          const avg = total / vals.length;
+          return { ...lap, total, avg };
+        }).sort((a, b) => b.avg - a.avg);
+
+        container.innerHTML = `
+          <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm fade-in">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+              <h3 class="font-display font-bold text-slate-900 text-base sm:text-lg">🏆 Skor Rata-rata dari 5 Aktivitas Utama</h3>
+              <span class="text-xs text-slate-500">Klik tab di atas untuk detail per aktivitas</span>
+            </div>
+            <div class="space-y-4">
+              ${summaryList.map((item, idx) => {
+                const pct = (item.avg / 5) * 100;
+                const style = getScoreStyle(item.avg);
+                return `
+                  <div>
+                    <div class="flex flex-wrap items-center justify-between gap-2 text-sm mb-1.5">
+                      <div class="flex items-center gap-2">
+                        <span class="w-6 h-6 rounded-full bg-slate-100 text-slate-700 font-bold text-xs flex items-center justify-center">${idx + 1}</span>
+                        <span class="font-bold text-slate-900">${item.name}</span>
+                        <span class="px-2 py-0.5 rounded-full text-[11px] font-bold ${item.tagClass}">${item.tag}</span>
+                      </div>
+                      <div class="flex items-center gap-2">
+                        <span class="text-xs text-slate-500">(${item.total.toFixed(1).replace('.', ',')}/25)</span>
+                        <span class="px-2.5 py-0.5 rounded-full text-xs font-extrabold ${style.badge}">${item.avg.toFixed(1).replace('.', ',')} / 5</span>
+                      </div>
+                    </div>
+                    <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden">
+                      <div class="h-full ${style.bar} rounded-full transition-all duration-500" style="width: ${pct}%"></div>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `;
+      } else {
+        const currentTab = activityTabs.find(t => t.id === activeActivityTab);
+        const sorted = [...laptopEvalData].sort((a, b) => b.scores[activeActivityTab].val - a.scores[activeActivityTab].val);
+
+        container.innerHTML = `
+          <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm fade-in">
+            <h3 class="font-display font-bold text-slate-900 text-base sm:text-lg mb-4">📌 Detail Skor: ${currentTab.label}</h3>
+            <div class="space-y-4">
+              ${sorted.map(item => {
+                const sc = item.scores[activeActivityTab];
+                const pct = (sc.val / 5) * 100;
+                const style = getScoreStyle(sc.val);
+                return `
+                  <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                      <div class="flex items-center gap-2">
+                        <span class="font-bold text-slate-900 text-sm sm:text-base">${item.name}</span>
+                        <span class="px-2 py-0.5 rounded-full text-[11px] font-bold ${item.tagClass}">${item.tag}</span>
+                      </div>
+                      <span class="px-2.5 py-0.5 rounded-full text-xs font-extrabold ${style.badge}">${sc.val.toString().replace('.', ',')} / 5</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-slate-200 rounded-full overflow-hidden mb-2">
+                      <div class="h-full ${style.bar} rounded-full" style="width: ${pct}%"></div>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${sc.note}</p>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    function setActivityTab(id) {
+      activeActivityTab = id;
+      renderActivityFilters();
+      renderActivityContent();
+    }
+
+    // ---------------------------------------------------------
+    // 3. PERBANDINGAN SKENARIO SEHARI-HARI (5 TAB)
+    // ---------------------------------------------------------
+    const scenarios = [
+      {
+        id: 'sidang',
+        tabLabel: '🎤 Sidang, Presentasi & Rapat',
+        title: 'Sidang, Presentasi & Rapat Daring (Zoom / Google Meet)',
+        winners: ['Acer Swift Go 14 AI (Windows)', 'HP Pavilion Aero 13 (Windows)'],
+        cards: [
+          {
+            title: 'Acer Swift Go 14 AI',
+            text: 'Kamera tajam QHD 1440p + 3 mikrofon dengan PurifiedVoice 2.0 untuk meredam suara bising di ruang publik.'
+          },
+          {
+            title: 'HP Pavilion Aero 13',
+            text: 'Kamera 5 MP IR + tombol fisik mute mikrofon untuk respon cepat saat presentasi.'
+          },
+          {
+            title: 'Proyektor HDMI vs MacBook Neo',
+            text: 'Semua laptop Windows punya HDMI bawaan (langsung colok proyektor). MacBook Neo punya Dual-mic Voice Isolation & Touch ID (varian tertentu), tapi wajib membawa adaptor USB-C ke HDMI.'
+          }
+        ]
+      },
+      {
+        id: 'kafe',
+        tabLabel: '☕ Kafe, Ruang Terang & Travel',
+        title: 'Kerja di Kafe, Ruang Terang & Perjalanan Jarak Jauh',
+        winners: ['ASUS Vivobook S14 OLED (Baterai)', 'HP Pavilion Aero 13 & MacBook Neo (Visibilitas)'],
+        cards: [
+          {
+            title: 'Pemenang Baterai — ASUS',
+            text: 'Baterai 70 Wh + efisiensi ARM (klaim s/d 30,5 jam) membuat Anda bebas bekerja tanpa cari colokan.'
+          },
+          {
+            title: 'Pemenang Visibilitas — HP & MacBook Neo',
+            text: 'HP (Anti-glare 400 nits) bebas pantulan lampu kafe. MacBook Neo (Liquid Retina 500 nits) paling cerah, baterai s/d 16 jam video / 11 jam web, dan charger mini 20W.'
+          },
+          {
+            title: 'Kepraktisan Charger Windows',
+            text: 'Keempat laptop Windows mendukung USB-C Power Delivery 65W — cukup bawa 1 kepala charger GaN 65W untuk mengisi daya laptop sekaligus iPhone.'
+          }
+        ]
+      },
+      {
+        id: 'konten',
+        tabLabel: '🎬 Konten Visual & Multi-Monitor',
+        title: 'Produksi Konten Visual, Aset Kamera & Multi-Monitor',
+        winners: ['Acer Swift Go 14 AI'],
+        cards: [
+          {
+            title: 'Acer Swift Go 14 AI (Terlengkap)',
+            text: 'Punya 2× Thunderbolt 4 / USB4 (multi-monitor 4K & transfer SSD super cepat) serta slot microSD bawaan.'
+          },
+          {
+            title: 'ASUS & Lenovo',
+            text: 'ASUS menyediakan 2× USB4 (40 Gbps), sedangkan Lenovo menyediakan slot microSD bawaan untuk memindahkan foto/video.'
+          },
+          {
+            title: 'Batasan MacBook Neo',
+            text: 'Dibatasi hanya mendukung 1 monitor eksternal 4K 60Hz, serta tanpa slot microSD dan tanpa USB-A bawaan.'
+          }
+        ]
+      },
+      {
+        id: 'teknis',
+        tabLabel: '📈 Teknis Ringan, Grafik & Hiburan',
+        title: 'Coding Ringan, Baca Grafik, Mengetik Panjang & Hiburan',
+        winners: ['Acer, HP, Lenovo (x86 Teknis)', 'MacBook Neo (Speaker & Hiburan)'],
+        cards: [
+          {
+            title: 'Coding, Python, Git & Grafik',
+            text: 'Berjalan 100% native x86 di Acer, HP, dan Lenovo. Layar 2,8K Acer paling tajam membaca grafik & tabel. Keyboard Lenovo & ASUS (1,7 mm) paling nyaman mengetik lama.'
+          },
+          {
+            title: 'Game Kasual',
+            text: 'Lancar di Intel Arc (Acer) & AMD Radeon (HP). Windows ARM (ASUS) sering terkendala sistem anti-cheat.'
+          },
+          {
+            title: 'Hiburan & Streaming — MacBook Neo',
+            text: 'MacBook Neo unggul di kualitas speaker yang penuh dan Apple Media Engine yang efisien untuk menonton/streaming.'
+          }
+        ]
+      },
+      {
+        id: 'apple',
+        tabLabel: '📱 Kenyamanan Ekosistem Apple',
+        title: 'Kenyamanan Ekosistem Apple (Pengguna iPhone)',
+        winners: ['MacBook Neo (Pemenang Mutlak)'],
+        cards: [
+          {
+            title: 'MacBook Neo (Native macOS)',
+            text: 'AirDrop instan, iCloud otomatis, salin-tempel langsung antara iPhone & Mac tanpa perlu install aplikasi pihak ketiga.'
+          },
+          {
+            title: 'Windows Rasa Paling Dekat Mac',
+            text: 'ASUS Vivobook S14 OLED (bangun sleep instan, dingin, baterai awet) dan Acer Swift Go 14 AI (bodi aluminium tipis 1,49 cm, layar setajam Retina).'
+          }
+        ],
+        tipBox: {
+          title: '💡 3 Aplikasi Jembatan Gratis Jika Memilih Laptop Windows (Tetap Nyaman Pakai iPhone)',
+          items: [
+            '<strong>iCloud for Windows:</strong> Sinkronisasi otomatis foto & file dari iPhone.',
+            '<strong>Microsoft Phone Link:</strong> Cek notifikasi & pesan iPhone langsung di layar laptop.',
+            '<strong>LocalSend:</strong> Kirim file super cepat setara AirDrop lewat Wi-Fi lokal.'
+          ]
+        }
+      }
+    ];
+
+    let activeScenarioId = 'sidang';
+
+    function renderScenarioTabs() {
+      const tabContainer = document.getElementById('scenario-tabs');
+      const contentContainer = document.getElementById('scenario-content');
+
+      tabContainer.innerHTML = scenarios.map(s => {
+        const active = s.id === activeScenarioId;
+        return `
+          <button
+            type="button"
+            onclick="selectScenario('${s.id}')"
+            class="px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer ${
+              active
+                ? 'bg-indigo-600 text-white shadow-sm'
+                : 'bg-white text-slate-600 border border-slate-200 hover:bg-slate-100'
+            }"
+          >
+            ${s.tabLabel}
+          </button>
+        `;
+      }).join('');
+
+      const sc = scenarios.find(s => s.id === activeScenarioId);
+      contentContainer.innerHTML = `
+        <div class="fade-in">
+          <h3 class="font-display text-lg sm:text-xl font-extrabold text-slate-900">${sc.title}</h3>
+          <div class="mt-3 flex flex-wrap items-center gap-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Pemenang:</span>
+            ${sc.winners.map(w => `
+              <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">🏆 ${w}</span>
+            `).join('')}
+          </div>
+          <div class="mt-5 grid grid-cols-1 md:grid-cols-${sc.cards.length === 2 ? '2' : '3'} gap-4">
+            ${sc.cards.map(c => `
+              <div class="p-4 rounded-xl bg-slate-50 border border-slate-100">
+                <h4 class="font-display font-bold text-indigo-900 text-sm mb-1.5">${c.title}</h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${c.text}</p>
+              </div>
+            `).join('')}
+          </div>
+          ${sc.tipBox ? `
+            <div class="mt-5 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-indigo-50 to-purple-50 border border-indigo-200/80">
+              <h4 class="font-display font-bold text-indigo-950 text-sm sm:text-base mb-2">${sc.tipBox.title}</h4>
+              <ul class="space-y-1.5 text-xs sm:text-sm text-slate-700">
+                ${sc.tipBox.items.map(it => `<li class="flex items-start gap-2"><span class="text-indigo-600 font-bold">•</span><span>${it}</span></li>`).join('')}
+              </ul>
+            </div>
+          ` : ''}
+        </div>
+      `;
+    }
+
+    function selectScenario(id) {
+      activeScenarioId = id;
+      renderScenarioTabs();
+    }
+
+    // ---------------------------------------------------------
+    // 4. PROFIL LENGKAP 5 LAPTOP
+    // ---------------------------------------------------------
+    const profiles = [
+      {
+        id: 'card-acer',
+        name: 'Acer Swift Go 14 AI',
+        code: 'SFG14-73',
+        badge: '🏆 Paling Seimbang & Aman',
+        badgeClass: 'bg-emerald-100 text-emerald-800',
+        borderClass: 'border-emerald-200',
+        bgClass: 'bg-white',
+        price: 'Rp 12,3 – 13,0 juta',
+        weight: '1,25 – 1,32 kg',
+        battery: '65 Wh (~7–10 jam)',
+        pros: [
+          'Layar paling tajam (2,8K 100% sRGB)',
+          'GPU Intel Arc terbaik untuk editing foto/video',
+          'Port terlengkap (2× Thunderbolt 4, HDMI, microSD)',
+          'Webcam QHD 1440p + peredam bising PurifiedVoice 2.0'
+        ],
+        cons: [
+          'Kipas terdengar saat beban berat',
+          'Speaker arah bawah kalah penuh dari MacBook',
+          'RAM soldered (tidak bisa di-upgrade)'
+        ],
+        ideal: 'Menginginkan satu laptop paling seimbang tanpa risiko kompatibilitas untuk tesis, kantor, dan edit visual.'
+      },
+      {
+        id: 'card-hp',
+        name: 'HP Pavilion Aero 13',
+        code: '13-bg0111AU',
+        badge: '🪶 Paling Ringan & Anti-Silau',
+        badgeClass: 'bg-sky-100 text-sky-800',
+        borderClass: 'border-sky-200',
+        bgClass: 'bg-white',
+        price: 'Rp 12,8 – 13,3 juta',
+        weight: 'Di bawah 1 kg',
+        battery: '43 Wh (~6–8 jam)',
+        pros: [
+          'Bobot teringan (di bawah 1 kg) & ringkas 13,3"',
+          'Layar anti-glare 400 nits nyaman di luar/kafe',
+          'Kamera 5 MP IR + tombol fisik mute mic',
+          'Performa x86 (Ryzen 5) kencang & bundling Office'
+        ],
+        cons: [
+          'Baterai terkecil (43 Wh, ~6–8 jam)',
+          'Belum OLED / 2K',
+          'Tanpa Thunderbolt & RAM soldered'
+        ],
+        ideal: 'Menempatkan bobot super ringan dan kepraktisan mobilitas kantor-kampus di atas segalanya.'
+      },
+      {
+        id: 'card-mac',
+        name: 'MacBook Neo',
+        code: 'Opsi Apple • 512 GB',
+        badge: '🍎 Opsi Apple Ecosystem',
+        badgeClass: 'bg-purple-100 text-purple-800',
+        borderClass: 'border-purple-300',
+        bgClass: 'bg-gradient-to-b from-white to-purple-50/40',
+        price: 'Rp 12,99 juta (512 GB)',
+        weight: '1,23 kg / 1,27 cm',
+        battery: '36,5 Wh (s/d 16 jam video / 11 jam web)',
+        pros: [
+          'Integrasi otomatis dengan iPhone / Apple Ecosystem (AirDrop, iCloud)',
+          'Bodi paling tipis (1,27 cm) & ringan (1,23 kg)',
+          'Layar Liquid Retina 500 nits sangat cerah & speaker penuh',
+          'Baterai irit & charger USB-C 20W mungil'
+        ],
+        cons: [
+          'RAM hanya 8 GB — setengah dari rival Windows',
+          'Port terbatas hanya 2× USB-C (tanpa HDMI/USB-A/microSD, butuh adaptor)',
+          'Batas 1 monitor eksternal 4K 60Hz; Office umumnya terpisah; Touch ID hanya di varian tertentu'
+        ],
+        ideal: 'Pengguna setia ekosistem Apple/iPhone yang memprioritaskan kemudahan sinkronisasi, portabilitas tipis, dan pemakaian tidak sampai membebani RAM 8 GB secara ekstrem.'
+      },
+      {
+        id: 'card-asus',
+        name: 'ASUS Vivobook S14 OLED',
+        code: 'S3407QA',
+        badge: '🔋 Baterai Paling Awet',
+        badgeClass: 'bg-amber-100 text-amber-800',
+        borderClass: 'border-slate-200',
+        bgClass: 'bg-white',
+        price: 'Rp 13,2 – 13,4 juta',
+        weight: '1,35 – 1,39 kg',
+        battery: '70 Wh (klaim s/d 30,5 jam)',
+        pros: [
+          'Baterai paling awet (70 Wh + efisiensi ARM)',
+          'Dingin & senyap saat dipakai bekerja',
+          'Layar OLED kontras tinggi & 2× USB4',
+          'Tahan banting standar militer MIL-STD-810H'
+        ],
+        cons: [
+          'Risiko kompatibilitas aplikasi x86/statistik/plugin di Windows ARM',
+          'Layar glossy (memantulkan cahaya di ruang terang)',
+          'Resolusi masih WUXGA (1920×1200)'
+        ],
+        ideal: 'Hanya memakai aplikasi native (Office, browser, media) dan mengutamakan baterai seharian penuh.'
+      },
+      {
+        id: 'card-lenovo',
+        name: 'Lenovo IdeaPad Slim 5 OLED',
+        code: '14IRL8',
+        badge: '⌨️ CPU & Keyboard Terbaik',
+        badgeClass: 'bg-indigo-100 text-indigo-800',
+        borderClass: 'border-slate-200',
+        bgClass: 'bg-white',
+        price: 'Rp 13,2 – 13,7 juta',
+        weight: '1,46 kg',
+        battery: '56,6 Wh (~7–10 jam)',
+        pros: [
+          'Tenaga CPU multi-core terbesar (Core i7 seri H)',
+          'Layar OLED 100% DCI-P3 akurat',
+          'Keyboard paling empuk untuk mengetik panjang',
+          'Speaker hadap atas lebih jernih'
+        ],
+        cons: [
+          'Paling berat (1,46 kg) dan bodi lebih tebal',
+          'GPU Intel UHD lemah untuk render video',
+          'Baterai lebih cepat turun di beban tinggi; tanpa Thunderbolt'
+        ],
+        ideal: 'Lebih sering bekerja di meja untuk multitasking CPU berat & mengetik panjang, jarang mengedit video.'
+      }
+    ];
+
+    function renderProfiles() {
+      const grid = document.getElementById('profile-grid');
+      grid.innerHTML = profiles.map(p => `
+        <article id="${p.id}" class="print-break-inside-avoid ${p.bgClass} rounded-2xl p-6 border-2 ${p.borderClass} shadow-sm flex flex-col justify-between scroll-mt-24">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="px-3 py-1 rounded-full text-xs font-bold ${p.badgeClass}">${p.badge}</span>
+              <span class="text-indigo-700 font-extrabold text-sm sm:text-base">${p.price}</span>
+            </div>
+            <h3 class="font-display text-xl font-extrabold text-slate-900">
+              ${p.name} <span class="text-slate-400 font-semibold text-sm">(${p.code})</span>
+            </h3>
+
+            <div class="mt-3 flex flex-wrap gap-2 text-xs font-medium text-slate-600">
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100">⚖️ ${p.weight}</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100">🔋 ${p.battery}</span>
+            </div>
+
+            <div class="mt-5">
+              <h4 class="text-xs font-bold uppercase tracking-wider text-emerald-700 mb-2">Kelebihan Utama</h4>
+              <ul class="space-y-1.5 text-sm text-slate-700">
+                ${p.pros.map(item => `
+                  <li class="flex items-start gap-2">
+                    <span class="text-emerald-600 font-bold shrink-0">✓</span>
+                    <span>${item}</span>
+                  </li>
+                `).join('')}
+              </ul>
+            </div>
+
+            <div class="mt-4">
+              <h4 class="text-xs font-bold uppercase tracking-wider text-amber-700 mb-2">Kekurangan Utama</h4>
+              <ul class="space-y-1.5 text-sm text-slate-600">
+                ${p.cons.map(item => `
+                  <li class="flex items-start gap-2">
+                    <span class="text-amber-500 font-bold shrink-0">⚠</span>
+                    <span>${item}</span>
+                  </li>
+                `).join('')}
+              </ul>
+            </div>
+          </div>
+
+          <div class="mt-5 pt-4 border-t border-slate-100">
+            <div class="p-3.5 rounded-xl bg-indigo-50/80 border border-indigo-100">
+              <span class="text-xs font-bold uppercase tracking-wider text-indigo-700 block mb-1">💡 Paling Cocok Jika...</span>
+              <p class="text-sm text-slate-800 leading-relaxed">${p.ideal}</p>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // ---------------------------------------------------------
+    // 5. TABEL SPESIFIKASI LENGKAP (10 PARAMETER + TOGGLE)
+    // ---------------------------------------------------------
+    const specRows = [
+      {
+        param: 'Estimasi Harga',
+        ringkas: true,
+        mac: 'Rp 12,99 juta (512 GB)',
+        acer: 'Rp 12,3–13,0 juta',
+        hp: 'Rp 12,8–13,3 juta',
+        asus: 'Rp 13,2–13,4 juta',
+        lenovo: 'Rp 13,2–13,7 juta'
+      },
+      {
+        param: 'Prosesor',
+        ringkas: false,
+        mac: 'Apple A18 Pro (6-core, ARM)',
+        acer: 'Intel Core Ultra 5 125H (x86)',
+        hp: 'AMD Ryzen 5 8640U (6-core/12-thread, x86)',
+        asus: 'Snapdragon X X1-26-100 (8-core, ARM)',
+        lenovo: 'Intel Core i7-13620H (10-core/16-thread, x86)'
+      },
+      {
+        param: 'Grafis (GPU)',
+        ringkas: false,
+        mac: 'Apple 5-core GPU + Media Engine',
+        acer: 'Intel Arc Integrated',
+        hp: 'AMD Radeon Integrated',
+        asus: 'Qualcomm Adreno + NPU 45 TOPS',
+        lenovo: 'Intel UHD Graphics (64 EU)'
+      },
+      {
+        param: 'RAM & SSD',
+        ringkas: true,
+        mac: '8 GB / 256–512 GB SSD',
+        acer: '16 GB LPDDR5X / 512 GB PCIe 4.0',
+        hp: '16 GB LPDDR5x-6400 / 512 GB PCIe 4.0',
+        asus: '16 GB LPDDR5X / 512 GB–1 TB PCIe 4.0',
+        lenovo: '16 GB LPDDR5-5200 / 512 GB PCIe 4.0'
+      },
+      {
+        param: 'Layar',
+        ringkas: true,
+        mac: '13,0" Liquid Retina IPS, 2408×1506 (219 PPI), 500 nits',
+        acer: '14,0" IPS 2,8K (2880×1800), 100% sRGB',
+        hp: '13,3" IPS 16:10, 1920×1200, 400 nits, 100% sRGB, anti-glare',
+        asus: '14,0" OLED 16:10, 1920×1200, 95% DCI-P3, glossy',
+        lenovo: '14,0" OLED 16:10, 1920×1200, 100% DCI-P3, glossy'
+      },
+      {
+        param: 'Port I/O',
+        ringkas: true,
+        mac: '1× USB-C (10 Gbps/DP), 1× USB-C (USB 2), audio jack',
+        acer: '2× Thunderbolt 4 / USB4, 2× USB-A, HDMI 2.1, microSD, audio jack',
+        hp: '2× USB-C (10 Gbps, PD/DP 1.4), 2× USB-A, HDMI 2.1, audio jack',
+        asus: '2× USB4 (40 Gbps, PD/DP), 2× USB-A, HDMI 2.1, audio jack',
+        lenovo: '2× USB-C 3.2 Gen 1, 2× USB-A, HDMI, microSD, audio jack'
+      },
+      {
+        param: 'Nirkabel',
+        ringkas: false,
+        mac: 'Wi-Fi 6E, Bluetooth 6',
+        acer: 'Wi-Fi 6E / Wi-Fi 7, Bluetooth 5.3/5.4',
+        hp: 'Wi-Fi 6, Bluetooth 5.3',
+        asus: 'Wi-Fi 6E / Wi-Fi 7, Bluetooth 5.3/5.4',
+        lenovo: 'Wi-Fi 6E, Bluetooth 5.1'
+      },
+      {
+        param: 'Webcam & Keamanan',
+        ringkas: false,
+        mac: 'Dual-mic Voice Isolation; Touch ID (varian tertentu)',
+        acer: 'QHD 1440p + PurifiedVoice 2.0 + fingerprint/IR + shutter',
+        hp: '5 MP IR (Windows Hello) + shutter + tombol mute mic',
+        asus: 'FHD 1080p IR (Windows Hello) + shutter',
+        lenovo: 'FHD 1080p IR (Windows Hello) + shutter'
+      },
+      {
+        param: 'Baterai & Charger',
+        ringkas: true,
+        mac: '36,5 Wh (s/d 16 jam video / 11 jam web), USB-C 20W',
+        acer: '65 Wh (~7–10 jam nyata), USB-C PD fast charge',
+        hp: '43 Wh (~6–8 jam nyata), USB-C 65W',
+        asus: '70 Wh (klaim s/d 30,5 jam), USB-C 65W',
+        lenovo: '56,6 Wh (~7–10 jam nyata), USB-C 65W'
+      },
+      {
+        param: 'Bobot & Ketebalan',
+        ringkas: true,
+        mac: '1,23 kg / 1,27 cm',
+        acer: '1,25–1,32 kg / 1,49 cm (engsel 180°)',
+        hp: 'Di bawah 1 kg / 1,65–1,74 cm',
+        asus: '1,35–1,39 kg / 1,59 cm (MIL-STD-810H)',
+        lenovo: '1,46 kg / 1,69–1,79 cm'
+      }
+    ];
+
+    let specMode = 'ringkas';
+
+    function setSpecMode(mode) {
+      specMode = mode;
+      const btnRingkas = document.getElementById('btn-mode-ringkas');
+      const btnLengkap = document.getElementById('btn-mode-lengkap');
+
+      if (mode === 'ringkas') {
+        btnRingkas.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition cursor-pointer bg-white text-indigo-700 shadow-sm';
+        btnLengkap.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition cursor-pointer text-slate-600 hover:text-slate-900';
+      } else {
+        btnLengkap.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition cursor-pointer bg-white text-indigo-700 shadow-sm';
+        btnRingkas.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition cursor-pointer text-slate-600 hover:text-slate-900';
+      }
+      renderSpecTable();
+    }
+
+    function renderSpecTable() {
+      const tbody = document.getElementById('spec-table-body');
+      const rows = specMode === 'ringkas' ? specRows.filter(r => r.ringkas) : specRows;
+
+      tbody.innerHTML = rows.map((r, idx) => `
+        <tr class="${idx % 2 === 0 ? 'bg-white' : 'bg-slate-50/70'} hover:bg-indigo-50/40 transition">
+          <td class="sticky left-0 z-10 ${idx % 2 === 0 ? 'bg-white' : 'bg-slate-50'} px-4 py-3.5 font-bold text-slate-900 border-r border-slate-200">
+            ${r.param}
+          </td>
+          <td class="px-4 py-3.5 text-slate-800 bg-purple-50/30 border-r border-slate-200">${r.mac}</td>
+          <td class="px-4 py-3.5 text-slate-900 font-medium bg-emerald-50/30 border-r border-slate-200">${r.acer}</td>
+          <td class="px-4 py-3.5 text-slate-900 font-medium bg-sky-50/30 border-r border-slate-200">${r.hp}</td>
+          <td class="px-4 py-3.5 text-slate-700 border-r border-slate-200">${r.asus}</td>
+          <td class="px-4 py-3.5 text-slate-700">${r.lenovo}</td>
+        </tr>
+      `).join('');
+    }
+
+    // ---------------------------------------------------------
+    // 6. CHECKLIST INTERAKTIF (6 ITEM + PROGRESS COUNTER)
+    // ---------------------------------------------------------
+    function initChecklist() {
+      const checkboxes = document.querySelectorAll('.checklist-box');
+
+      try {
+        const saved = JSON.parse(localStorage.getItem('laptop_checklist_v2') || '{}');
+        checkboxes.forEach(cb => {
+          if (saved[cb.dataset.key]) cb.checked = true;
+        });
+      } catch (e) {
+        // Abaikan jika localStorage tidak tersedia
+      }
+
+      function updateChecklistUI() {
+        const total = checkboxes.length;
+        const checkedCount = Array.from(checkboxes).filter(cb => cb.checked).length;
+        const pct = (checkedCount / total) * 100;
+
+        const bar = document.getElementById('checklist-bar');
+        const badge = document.getElementById('checklist-badge');
+
+        bar.style.width = pct + '%';
+
+        if (checkedCount === total) {
+          badge.textContent = `${total}/${total} Semua Dicek! 🎉`;
+          badge.className = 'inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-600 text-white font-bold text-sm self-start sm:self-auto shrink-0 shadow-sm transition-colors';
+        } else {
+          badge.textContent = `${checkedCount}/${total} dicek`;
+          badge.className = 'inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-100 text-slate-700 font-bold text-sm self-start sm:self-auto shrink-0 transition-colors';
+        }
+
+        try {
+          const state = {};
+          checkboxes.forEach(cb => { state[cb.dataset.key] = cb.checked; });
+          localStorage.setItem('laptop_checklist_v2', JSON.stringify(state));
+        } catch (e) {
+          // Abaikan jika localStorage tidak tersedia
+        }
+      }
+
+      checkboxes.forEach(cb => cb.addEventListener('change', updateChecklistUI));
+      updateChecklistUI();
+    }
+
+    // ---------------------------------------------------------
+    // INISIALISASI HALAMAN
+    // ---------------------------------------------------------
+    document.addEventListener('DOMContentLoaded', () => {
+      renderPrioritySelector();
+      renderActivityFilters();
+      renderActivityContent();
+      renderScenarioTabs();
+      renderProfiles();
+      setSpecMode('ringkas');
+      initChecklist();
+    });
+  </script>
+</body>
+</html>
